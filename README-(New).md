@@ -9,23 +9,23 @@ In order to successfully clone and execute the project setup, please navigate th
     * Latest version of Apple Mac Operating System
 
 ### Getting Started
-    * Docker
+    * ### Docker
       * Installation guide for Windows:
         [Docker Installation for Windows Operating System](https://docs.docker.com/docker-for-windows/install/)
       * Installation guide for Mac:
         [Docker Installation for Mac Operating System](https://docs.docker.com/docker-for-mac/release-notes/)
-    * Confluent Kafka (Using Docker)
+    * ### Confluent Kafka (Using Docker)
       * Setup the Confluent Kafka using Docker
         [Confluent Kafka using Docker](https://docs.confluent.io/current/installation/docker/installation/index.html)
-    * Python Flask
+    * ### Python Flask
       * [Link for Python Flask Installation](https://flask.palletsprojects.com/en/1.1.x/installation/)
       * The Python Flask Module needs to be installed for 3 micro-services namely Data Retrieval, Model Execution & Post- Processing
       * Navigate to the root directory of each and every above-mentioned micro-services and follow the installation guide
         as mentioned in the URL.
-    * Micro-service specific libraries
+    * ### Micro-service specific libraries
       * The following are the Micro-service specific dependencies. Put these in the requirements.txt for the corresponding
         micro-service and execute the command 'run requirements.txt'
-      * Data Retrieval
+      * ### Data Retrieval
         The following dependencies need to be installed for the Data Retrieval Micro-service
           appdirs==1.4.3
           arm-pyart==1.11.0
@@ -62,7 +62,7 @@ In order to successfully clone and execute the project setup, please navigate th
           virtualenv==20.0.2
           Werkzeug==1.0.0
           zipp==2.2.0
-      * Model Execution
+      * ### Model Execution
         The following dependencies need to be installed for the Model Execution Micro-service
           arm-pyart==1.11.0
           certifi==2019.11.28
@@ -98,7 +98,7 @@ In order to successfully clone and execute the project setup, please navigate th
           virtualenv==20.0.2
           Werkzeug==1.0.0
           zipp==2.2.0
-      * Post Processing
+      * ### Post Processing
         The following dependencies need to be installed for the Data Retrieval Micro-service
           appdirs==1.4.3
           arm-pyart==1.11.0
@@ -135,7 +135,20 @@ In order to successfully clone and execute the project setup, please navigate th
           virtualenv==20.0.2
           Werkzeug==1.0.0
           zipp==2.2.0
+    * ### Ports
+      * In order to successfully execute the Project setup the following ports should be idle on the client machine.
+        * User Interface
+          Port: 3000
+        * Data Retrieval
+          Port: 7000
+        * Model Execution
+          Port: 7500
+        * Post Processing
+          Port: 5500
+        * API Gateway
+          Port: 4000
+        * User Management
+          Port: 8085
 
-      
 
 
