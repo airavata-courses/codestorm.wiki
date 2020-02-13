@@ -14,6 +14,9 @@ In order to successfully clone and execute the project setup, please navigate th
         [Docker Installation for Windows Operating System](https://docs.docker.com/docker-for-windows/install/)
       * Installation guide for Mac:
         [Docker Installation for Mac Operating System](https://docs.docker.com/docker-for-mac/release-notes/)
+    * Confluent Kafka (Using Docker)
+      * Setup the Confluent Kafka using Docker
+        [Confluent Kafka using Docker](https://docs.confluent.io/current/installation/docker/installation/index.html)
        
       
 
