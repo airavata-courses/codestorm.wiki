@@ -18,8 +18,10 @@ In order to successfully clone and execute the project setup, please navigate th
       * Setup the Confluent Kafka using Docker
         [Confluent Kafka using Docker](https://docs.confluent.io/current/installation/docker/installation/index.html)
     * Python Flask
+      * [Link for Python Flask Installation](https://flask.palletsprojects.com/en/1.1.x/installation/)
       * The Python Flask Module needs to be installed for 3 micro-services namely Data Retrieval, Model Execution & Post- Processing
-       
+      * Navigate to the root directory of each and every above-mentioned micro-services and follow the installation guide
+        as mentioned in the URL.
       
 
 
