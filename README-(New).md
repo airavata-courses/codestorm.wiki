@@ -11,9 +11,9 @@ In order to successfully clone and execute the project setup, please navigate th
 ### Getting Started
     * Docker
       * Installation guide for Windows:
-        Link: [Docker For Windows Operating System](https://docs.docker.com/docker-for-windows/install/)
+        Link: [Docker Installation for Windows Operating System](https://docs.docker.com/docker-for-windows/install/)
       * Installation guide for Mac:
-        Link: [Docker For Mac Operating System](https://docs.docker.com/docker-for-mac/release-notes/)
+        Link: [Docker Installation for Mac Operating System](https://docs.docker.com/docker-for-mac/release-notes/)
        
       
 
