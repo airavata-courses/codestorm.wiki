@@ -8,12 +8,13 @@
 
 ## **1. API Gateway** 
 All calls from client to microservices are rendered by API Gateway.
+Runs on Port 4000
 
 ## **Pre-requisites:**
 1. Node JS 
 2. Express JS
 
-### **Starting Microservices**
+### **Starting API Gateway**
 1. npm run start
 
 
