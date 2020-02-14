@@ -96,7 +96,19 @@ Post Processing runs on port 5500.
 2. python3 app.py
 
 ### **Steps to run the Project**
-1. 
-
+1. Pull the entire code base from the master branch.
+2. Set up React and Node JS
+3. Run all the servers.
+4. Run the following command to install all the dependencies
+   npm install 
+5. Run the following command to start the server
+   npm start
+6. Register as a User
+7. Login using the Credentials
+8. Click on the Man icon on top right
+9. Click on the Data Retrieval
+10. Click on the Model Execution
+11. Click on Post Processing
+12. P.S : Model Execution and Post Processing sometimes work & sometimes don't due to the issue from Kafka Production and Consumption not being performed properly but all microservices run properly when run independently.
 
 
