@@ -22,6 +22,7 @@ In order to successfully clone and execute the project setup, please navigate th
       * The Python Flask Module needs to be installed for 3 micro-services namely Data Retrieval, Model Execution & Post- Processing
       * Navigate to the root directory of each and every above-mentioned micro-services and follow the installation guide
         as mentioned in the URL.
+      * Install Python Flask using the command pip3 install flask
     * ### Micro-service specific libraries
       * The following are the Micro-service specific dependencies. Put these in the requirements.txt for the corresponding
         micro-service and execute the command 'run requirements.txt'
