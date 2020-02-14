@@ -6,7 +6,18 @@
 
 ## **Getting Started**
 
-## **1. User Management** 
+## **1. API Gateway** 
+All calls from client to microservices are rendered by API Gateway.
+
+## **Pre-requisites:**
+1. Node JS 
+2. Express JS
+
+### **Starting Microservices**
+1. npm run start
+
+
+## **2. User Management** 
 User is authenticated using JWT token.
 User Management runs on port 8085.
 
@@ -19,7 +30,7 @@ AVA_HOME environment variable needs to be set to the JAVA installation directory
 2. mvn spring-boot:run
 
 
-## **2. Session Management** 
+## **3. Session Management** 
 Session Management is used for tracking user activities.
 Session Management runs on port 8089.
 
@@ -33,7 +44,7 @@ AVA_HOME environment variable needs to be set to the JAVA installation directory
 
 
 
-## **3. Data Retrieval** 
+## **4. Data Retrieval** 
 Data Retrieval is used for fetching data.
 Data Retrieval runs on port 7000.
 
@@ -54,7 +65,7 @@ Data Retrieval runs on port 7000.
 2. python3 app.py
 
 
-## **3. Model Execution** 
+## **5. Model Execution** 
 Model Execution is used to process the fetched data.
 Model Execution runs on port 7500.
 
@@ -75,7 +86,7 @@ Model Execution runs on port 7500.
 2. python3 app.py
 
 
-## **4. Post Processing** 
+## **6. Post Processing** 
 Post Processing displays the Model Execution result.
 Post Processing runs on port 5500.
 
