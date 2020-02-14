@@ -32,3 +32,46 @@ AVA_HOME environment variable needs to be set to the JAVA installation directory
 2. mvn spring-boot:run
 
 
+
+## **3. Data Retrieval** 
+Data Retrieval is used for fetching data.
+Data Retrieval runs on port 7000.
+
+## **Pre-requisites:**
+1. python3 or higher
+2. pip3 or higher
+3. Install Docker https://docs.docker.com/install/
+4. Install Docker confluent-kafka 
+   https://docs.confluent.io/current/quickstart/ce-docker-quickstart.html#ce-docker-quickstart
+   Follow the steps listed on the website.
+
+## **Install required libraries**
+1. Linux or mac: pip3.7 install -r requirements.txt
+2. Windows: pip3 install -r requirements.txt
+
+### **Starting Micro-service**
+1. Navigate to Data Retrieval
+2. python3 app.py
+
+
+## **3. Model Execution** 
+Model Execution is used to process the fetched data.
+Model Execution runs on port 7500.
+
+## **Pre-requisites:**
+1. python3 or higher
+2. pip3 or higher
+3. Install Docker https://docs.docker.com/install/
+4. Install Docker confluent-kafka 
+   https://docs.confluent.io/current/quickstart/ce-docker-quickstart.html#ce-docker-quickstart
+   Follow the steps listed on the website.
+
+## **Install required libraries**
+1. Linux or mac: pip3.7 install -r requirements.txt
+2. Windows: pip3 install -r requirements.txt
+
+### **Starting Micro-service**
+1. Navigate to Model Execution
+2. python3 app.py
+
+
