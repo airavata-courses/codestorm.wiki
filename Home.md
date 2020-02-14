@@ -95,6 +95,8 @@ Post Processing runs on port 5500.
 1. Navigate to Post Processing
 2. python3 app.py
 
+### **Steps to run the Project**
+1. 
 
 
 
