@@ -139,12 +139,17 @@ A simple react front end to retrieve, process and analyze weather data.
 Follow the steps to start the front end service:
 1. On Ternminal.
 2. Go inside frontend directory.
-3.
+3. Run the following command: npm start
 
 Front End URL: http://localhost:3000/
 
 ## **Pre-requisites:**
-1. Install NodeJS version: v13.8.0
+Do the following inside frontend directory:
+1. Install NodeJS version: v13.8.0.
+You can find it at: https://www.tutorialspoint.com/nodejs/nodejs_environment_setup.htm
+2. Install nom using the following command: npm install
+3. Follow this tutorial to install react:
+https://www.tutorialspoint.com/reactjs/reactjs_environment_setup.htm
 
 
 
@@ -163,5 +168,4 @@ Front End URL: http://localhost:3000/
 10. Click on the Model Execution
 11. Click on Post Processing
 12. P.S : Model Execution and Post Processing sometimes work & sometimes don't due to the issue from Kafka Production and Consumption not being performed properly but all microservices run properly when run independently.
-
 
