@@ -133,7 +133,7 @@ Post Processing runs on port 5500.
 1. Navigate to Post Processing
 2. flask run --port=5500
 
-### **Front End**
+## **7. Front End**
 A simple react front end to retrieve, process and analyze weather data.
 
 Follow the steps to start the front end service:
@@ -143,7 +143,7 @@ Follow the steps to start the front end service:
 
 Front End URL: http://localhost:3000/
 
-## **Pre-requisites:**
+### **Pre-requisites:**
 Do the following inside frontend directory:
 1. Install NodeJS version: v13.8.0.
 You can find it at: https://www.tutorialspoint.com/nodejs/nodejs_environment_setup.htm
