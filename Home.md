@@ -10,8 +10,15 @@
 All calls from client to microservices are rendered by API Gateway.
 Runs on Port 4000
 
+Follow the steps to run API Gateway:
+1. On Terminal.
+2. Go to APIGateway Directory.
+3. Open REST Gateway
+4. Run server.js using the following command: npm run start
+
+
 ## **Pre-requisites:**
-1. Node JS 
+1. Node JS: v13.8.0
 2. Express JS
 
 ### **Starting API Gateway**
@@ -22,22 +29,39 @@ Runs on Port 4000
 User is authenticated using JWT token.
 User Management runs on port 8085.
 
+Follow the steps to run User Management:
+1. On Terminal.
+2. Go to UserManagement Directory.
+3. Run the following commands:
+       1. mvn clean install
+       2. mvn spring-boot:run
+
 ## **Pre-requisites:**
-1. Java 
-AVA_HOME environment variable needs to be set to the JAVA installation directory. Refer: https://www.java.com/en/download/
+1. Java: Version 8
+AVA_HOME environment variable needs to be set to the JAVA installation directory. 
+Refer: https: //www.java.com/en/download/
+SpringBoot: 2.2.0
 
 ### **Starting Microservices**
 1. mvn clean install
 2. mvn spring-boot:run
 
 
-## **3. Session Management** 
+## **3. Session Management** (Not yet integrated - Present on Session Management branch)
 Session Management is used for tracking user activities.
 Session Management runs on port 8089.
 
 ## **Pre-requisites:**
-1. Java 
-AVA_HOME environment variable needs to be set to the JAVA installation directory. Refer: https://www.java.com/en/download/
+1. Java Version: 8
+AVA_HOME environment variable needs to be set to the JAVA installation directory. 
+Refer: https://www.java.com/en/download/
+
+Follow the steps to run Session Management (Indepedently):
+1. On Terminal
+2. Go to sessionmanagement-2 Directory.
+3. Run the following commands:
+       1. mvn clean install
+       2. mvn spring-boot:run
 
 ### **Starting Microservices**
 1. mvn clean install
@@ -62,8 +86,9 @@ Data Retrieval runs on port 7000.
 2. Windows: pip3 install -r requirements.txt
 
 ### **Starting Micro-service**
-1. Navigate to Data Retrieval
-2. python3 app.py
+1. On Terminal.
+2. Navigate to DataRetrieval.
+3. flask run --port=7000
 
 
 ## **5. Model Execution** 
@@ -71,10 +96,11 @@ Model Execution is used to process the fetched data.
 Model Execution runs on port 7500.
 
 ## **Pre-requisites:**
-1. python3 or higher
-2. pip3 or higher
-3. Install Docker https://docs.docker.com/install/
-4. Install Docker confluent-kafka 
+1. python version 3 or higher.
+2. pip python 3 or higher.
+3. Docker version 19.03.5 to be installed.
+4. Install Docker https://docs.docker.com/install/
+5. Install Docker confluent-kafka 
    https://docs.confluent.io/current/quickstart/ce-docker-quickstart.html#ce-docker-quickstart
    Follow the steps listed on the website.
 
@@ -84,7 +110,7 @@ Model Execution runs on port 7500.
 
 ### **Starting Micro-service**
 1. Navigate to Model Execution
-2. python3 app.py
+2. flask run --port=7500
 
 
 ## **6. Post Processing** 
@@ -105,7 +131,10 @@ Post Processing runs on port 5500.
 
 ### **Starting Micro-service**
 1. Navigate to Post Processing
-2. python3 app.py
+2. flask run --port=5500
+
+### **Front End**
+
 
 ### **Steps to run the Project**
 1. Pull the entire code base from the master branch.
