@@ -199,3 +199,18 @@ https://www.tutorialspoint.com/reactjs/reactjs_environment_setup.htm
     - Navigate to the bin directory of the installation
     - Execute the command sh ./jmeter.sh on the terminal
 
+### **Steps for Testing**
+
+1. #### **User Management Microservice**
+   - Login in to the Blazemeter Plugin
+   - Assign an identifier / name to the Test E.x. LoginTest
+   - Hit the URL for the Login Page
+   - Start the recording on the Blazemeter for the LoginTest
+   - Login into the interface using credentials
+   - Stop the recording on the Blazemeter for the LoginTest
+   - Save the recorded file .jmx extension
+   - Import the saved jmx file into Apache Jmeter Workspace.
+   - Click on the Thread Group and add a number of Users (Load) and the Ramp Up period
+2. #### **Other Microservices**
+
+
