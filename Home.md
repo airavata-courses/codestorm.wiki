@@ -209,5 +209,8 @@ https://www.tutorialspoint.com/reactjs/reactjs_environment_setup.htm
    - Save the recorded file .jmx extension
    - Import the saved jmx file into Apache Jmeter Workspace.
    - Click on the Thread Group and add a number of Users (Load) and the Ramp Up period
+   - E.x. If the Users OR Number of Threads = 100 and the Ramp Up Period = 200 seconds then every thread spawned is at a
+          2 minute interval from its previous and next thread.
+   - Right Click on the Thread Group > Select Listeners > click on View Graph Results
 
 
