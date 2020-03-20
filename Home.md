@@ -211,6 +211,8 @@ https://www.tutorialspoint.com/reactjs/reactjs_environment_setup.htm
    - Click on the Thread Group and add a number of Users (Load) and the Ramp Up period
    - E.x. If the Users OR Number of Threads = 100 and the Ramp Up Period = 200 seconds then every thread spawned is at a
           2 minute interval from its previous and next thread.
-   - Right Click on the Thread Group > Select Listeners > click on View Graph Results
+   - Right Click on the Thread Group > Select Listeners > click on Graph Results
+   - Click on the Triangle shaped Green colored button to start the test.
+   - As the test progresses, the results can be viewed by Clicking on the Graph Results under Thread group
 
 
