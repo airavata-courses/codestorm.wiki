@@ -192,4 +192,10 @@ https://www.tutorialspoint.com/reactjs/reactjs_environment_setup.htm
     - Place the folder into C:\Program Files 
     - Navigate to the bin directory of the installation 
     - Double click on the jmeter Windows Batch File to launch the application
+      #### **Linux**
+    - Open the command line interface and navigate to the navigate to the bin directory of the installation
+    - execute the command ./jmeter
+      #### **Mac**
+    - Navigate to the bin directory of the installation
+    - Execute the command sh ./jmeter.sh on the terminal
 
