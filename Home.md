@@ -171,3 +171,15 @@ https://www.tutorialspoint.com/reactjs/reactjs_environment_setup.htm
 
 ### **Performance Testing Using Jmeter**
 
+1. An Apache Jmeter based performance testing has been conducted on all the Microservices.
+2. The Jmeter tool aids in conducting the tests using different loads.
+3. Load Tests help identify the maximum number of requests each service can handle as well as the bottlenecks due to which 
+   the performance starts degrading
+4. The load tests are conducted via a simulation of the real user scenarios.
+
+## **Prerequisites for Apache Jmeter**
+1. Java version 8 or higher
+2. Multi core CPUs with 4 or more cores
+3. At least 16 GB RAM
+4. 1 Gbps LAN 
+
