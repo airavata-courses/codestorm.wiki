@@ -184,3 +184,6 @@ https://www.tutorialspoint.com/reactjs/reactjs_environment_setup.htm
 4. 1 Gbps LAN 
 5. Blazemeter (Extension from the Chrome Web Store)
 
+### **Installation Steps**
+1. Download JMeter from https://jmeter.apache.org/download_jmeter.cgi
+
