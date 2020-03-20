@@ -188,7 +188,7 @@ https://www.tutorialspoint.com/reactjs/reactjs_environment_setup.htm
 1. Login to https://jmeter.apache.org/download_jmeter.cgi
 2. Under the Binaries Section, click on the link with .zip extension.
 3. Once the download is complete, extract the contents of the zip file into a new folder.
-      Windows:
+      #### **Windows**
     - Place the folder into C:\Program Files 
     - Navigate to the bin directory of the installation 
     - Double click on the jmeter Windows Batch File to launch the application
