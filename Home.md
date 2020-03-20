@@ -182,4 +182,5 @@ https://www.tutorialspoint.com/reactjs/reactjs_environment_setup.htm
 2. Multi core CPUs with 4 or more cores
 3. At least 16 GB RAM
 4. 1 Gbps LAN 
+5. Blazemeter (Extension from the Chrome Web Store)
 
