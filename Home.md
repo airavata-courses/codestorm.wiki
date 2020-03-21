@@ -47,9 +47,9 @@ SpringBoot: 2.2.0
 2. mvn spring-boot:run
 
 
-## **3. Session Management** (Not yet integrated - Present on Session Management branch)
+## **3. Session Management** 
 Session Management is used for tracking user activities.
-Session Management runs on port 8089.
+Session Management runs on port 8082.
 
 ## **Pre-requisites:**
 1. Java Version: 8
