@@ -13,7 +13,7 @@ http://149.165.170.97:30007/login
 http://149.165.169.89:8080/
 Git Webhook has been implemented and build is triggered on commit to 'dockerize-flask-node' branch.
 
-There are 6 pipelines for the 6 microservices: UserManagement SessionManagement PostProcessor APIGateway ModellingService DataRetriever UI
+There are 6 pipelines for the 6 microservices: UserManagement SessionManagement PostProcessing APIGateway ModelExecution DataRetrieveal Frontend Confluentinc-Kafka
 
 ## Jmeter testing and result
 
