@@ -17,6 +17,11 @@ http://149.165.170.97:30007/login
 
 ## Kubernetes
 * There is 1 master node and 3 slave nodes.
+* Master Node: 149.165.170.97
+* Node1 : 149.165.170.33
+* Node2 : 149.165.170.83
+* Node3 : 149.165.170.173
+* Kubernetes Setup
 
 ## Jenkins instance:
 * Git Webhook has been implemented and build is triggered on commit to 'dockerize-flask-node' branch.
