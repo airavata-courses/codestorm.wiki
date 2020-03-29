@@ -20,7 +20,7 @@ https://github.com/airavata-courses/codestorm.git
 ### 6. Check status of the cluster:
 openstack coe cluster show _clustername_
 
-### Now we need to configure kubectl (kubectl version: v1.11.1)
+### 7. Configure kubectl (kubectl version: v1.11.1)
 * mkdir kubectl_secret
 * cd kubectl_secret
 * openstack coe cluster config _clustername_
