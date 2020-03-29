@@ -15,6 +15,11 @@
 ## You can access the project at: 
 http://149.165.170.97:30007/login
 
+## Dockerhub Repositoy:
+```
+ codestorm2020
+```
+
 ## Kubernetes
 * There is 1 master node and 3 slave nodes.
 * Master Node: 149.165.170.97
