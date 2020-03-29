@@ -21,7 +21,7 @@ http://149.165.170.97:30007/login
 * Node1 : 149.165.170.33
 * Node2 : 149.165.170.83
 * Node3 : 149.165.170.173
-* Kubernetes Setup
+* [Kubernetes Setup](https://github.com/airavata-courses/codestorm/wiki/Kubernetes-Setup)
 
 ## Jenkins instance:
 * Git Webhook has been implemented and build is triggered on commit to 'dockerize-flask-node' branch.
