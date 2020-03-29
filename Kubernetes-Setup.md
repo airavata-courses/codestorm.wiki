@@ -1,5 +1,7 @@
 ### 1. Clone the code from 
-> https://github.com/airavata-courses/codestorm.git
+```
+https://github.com/airavata-courses/codestorm.git
+```
 
 ### 2. First we need to install the OpenStack client:
 ``` python
