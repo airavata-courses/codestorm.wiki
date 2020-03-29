@@ -24,7 +24,8 @@ openstack coe cluster show _clustername_
 * mkdir kubectl_secret
 * cd kubectl_secret
 * openstack coe cluster config _clustername_
-* Now we should be able to access the nodes:
-kubectl get nodes
+
+### Now we should be able to access the nodes:
+* kubectl get nodes
 
 
