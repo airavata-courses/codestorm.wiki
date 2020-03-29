@@ -6,8 +6,17 @@
 3. Jenkins CI/CD for deployment of Docker Containers.
 4. Load testing using JMeters.
 
+## Flow:
+1. Commit to dockerized-flask-node.
+2. Jenkin triggers build.
+3. Image is pushed on Docker hub.
+4. Build pods from the image. 
+
 ## You can access the project at: 
 http://149.165.170.97:30007/login
+
+## Kubernetes
+* There is 1 master node and 3 slave nodes.
 
 ## Jenkins instance:
 * Git Webhook has been implemented and build is triggered on commit to 'dockerize-flask-node' branch.
