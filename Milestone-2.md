@@ -11,6 +11,9 @@ http://149.165.170.97:30007/login
 
 ## Jenkins instance:
 http://149.165.169.89:8080/
+Git Webhook has been implemented and build is triggered on commit to 'dockerize-flask-node' branch.
+
+There are 6 pipelines for the 6 microservices: UserManagement SessionManagement PostProcessor APIGateway ModellingService DataRetriever UI
 
 ## Jmeter testing and result
 
