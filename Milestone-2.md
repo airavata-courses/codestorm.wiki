@@ -29,7 +29,7 @@ http://149.165.170.97:30007/login
 * [Kubernetes Setup](https://github.com/airavata-courses/codestorm/wiki/Kubernetes-Setup)
 
 ## Jenkins instance:
-* Git Webhook has been implemented and build is triggered on commit to [dockerize-flask-node branch](https://github.com/airavata-courses/codestorm/tree/dockerize-flask-node) branch.
+* Git Webhook has been implemented and build is triggered on commit to [dockerize-flask-node branch](https://github.com/airavata-courses/codestorm/tree/dockerize-flask-node).
 * Link is :
 http://149.165.169.89:8080/
 * There are 8 pipelines for the 8 microservices: UserManagement, SessionManagement, PostProcessing, APIGateway, ModelExecution, DataRetrieveal, Frontend, Confluentinc-Kafka
