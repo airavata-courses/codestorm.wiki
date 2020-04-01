@@ -36,4 +36,8 @@ http://149.165.169.89:8080/
 
 ## Jmeter testing and result
 
+Please click on the following link to access the Jmeter Testing Details:
+
+https://github.com/airavata-courses/codestorm/wiki/Jmeter-Testing-of-the-Microservices
+
 
