@@ -42,6 +42,18 @@ https://github.com/airavata-courses/codestorm/wiki/Jmeter-Testing-of-the-Microse
 
 ## Jmeter test results
 
+Login 500 Requests (Summary Report)
 ![UM-Login-500](https://user-images.githubusercontent.com/46185856/79014688-6a993800-7b39-11ea-8499-c04dba20453c.png)
+
+Login 500 Requests (Graph Results)
+![UM-Login-500-1](https://user-images.githubusercontent.com/46185856/79014807-a6cc9880-7b39-11ea-8ebc-2f23980485ea.png)
+
+Login 1000 Requests (Summary Report)
+![UM-Login-1000](https://user-images.githubusercontent.com/46185856/79014891-cd8acf00-7b39-11ea-9095-f39e3de16c53.png)
+
+Login 1000 Requests (Graph Results)
+![UM-Login-1000-1](https://user-images.githubusercontent.com/46185856/79014927-dda2ae80-7b39-11ea-841c-32d3e57376de.png)
+
+
 
 
