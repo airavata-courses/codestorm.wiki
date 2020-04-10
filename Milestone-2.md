@@ -54,6 +54,19 @@ Login 1000 Requests (Summary Report)
 Login 1000 Requests (Graph Results)
 ![UM-Login-1000-1](https://user-images.githubusercontent.com/46185856/79014927-dda2ae80-7b39-11ea-841c-32d3e57376de.png)
 
+Signup 500 Requests (Summary Report)
+![UM-Signup-500](https://user-images.githubusercontent.com/46185856/79015918-c795ed80-7b3b-11ea-924f-e9e9526e5fe2.png)
+
+Signup 500 Requests (Graph Results)
+![UM-Signup-500-1](https://user-images.githubusercontent.com/46185856/79015929-cf559200-7b3b-11ea-8466-f3861105ff6e.png)
+
+Signup 1000 Requests (Summary Report)
+![UM-Signup-1000](https://user-images.githubusercontent.com/46185856/79015939-d67ca000-7b3b-11ea-981b-6777ea417144.png)
+
+Signup 1000 Requests (Graph Report)
+![UM-Signup-1000-1](https://user-images.githubusercontent.com/46185856/79015968-e2686200-7b3b-11ea-9a35-6e434b0ec8ed.png)
+
+
 
 
 
