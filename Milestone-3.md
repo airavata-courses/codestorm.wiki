@@ -13,3 +13,6 @@ The system is vulnerable to the security threats
 The system is susceptible to a very large number of requests
 ### Logging and Monitoring
 The system lacks a detailed logging mechanism that can aid in detecting possible causes of failure
+
+## Proposed Solution:
+In order to overcome the above-mentioned pitfalls, the team plans to use the service mesh technology using Istio. The Istio based service mesh technology coupled with Kubernetes Cluster deployment will help overcome the above-mentioned problems viz externalizing service communications and the related configurations, enforcing security measures via Transport Level Security (TLS) and policies such as Access Control Lists (ACLs), maintaining the load balancing via configurable algorithms, enabling the request logging & collecting the metrics
