@@ -5,3 +5,4 @@ The Milestone 3 for Code-storm team comprises of the implementation of service m
 
 ## Problem Statement:
 * The Code-storm project comprises of 5 micro services namely User Management, Session Management, Data Retrieval, Model Execution & Post Processing along with an API gateway that connects these services to the User Interface
+* Each of the micro services has been containerized using Docker and the communication between the same has been made possible through Apache Kafka.
