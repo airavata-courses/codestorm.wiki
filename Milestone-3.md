@@ -1,4 +1,4 @@
 # Implementation of Service Mesh Technology for Code-storm Micro services
 
 ## Introduction:
-The Milestone 3 for Code-storm team comprises of the implementation of service mesh technology across all the micro services. This technology manages all the service to service communication and resides at the infrastructure layer of the system.
+The Milestone 3 for Code-storm team comprises of the implementation of service mesh technology across all the micro services. This technology manages all the service to service communication and resides at the infrastructure layer of the system. This is typically achieved via usage of web proxy server OR "side-car" proxies that are deployed along with the each micro service via which all the system traffic is routed.
