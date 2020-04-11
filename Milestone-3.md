@@ -16,3 +16,13 @@ The system lacks a detailed logging mechanism that can aid in detecting possible
 
 ## Proposed Solution:
 In order to overcome the above-mentioned pitfalls, the team plans to use the service mesh technology using Istio. The Istio based service mesh technology coupled with Kubernetes Cluster deployment will help overcome the above-mentioned problems viz externalizing service communications and the related configurations, enforcing security measures via Transport Level Security (TLS) and policies such as Access Control Lists (ACLs), maintaining the load balancing via configurable algorithms, enabling the request logging & collecting the metrics
+
+## Implementation Plan:
+1. Install Instio Control Pane in the Kubernetes Cluster.
+2. Enable "side-car" proxies for each of the micro services.
+3. Initially target the test pods through single service in a cluster
+4. Add Envoy proxy configurations to each of the pods to generate a new YAML file
+5. Upon the deployment of the new file, each pod will have two containers one for the actual application and the another for the Envoy proxy
+6. Execution of the creation command on the new YAML file results in the start of the Envoy proxy "side-car"
+7. Deploy the minimal Istio resources in order to route traffic to service and pods
+8. Use the Vanilla Kubernetes approach to create a second deployment via a new docker image tagged to the same pod label and eventually deploy all the micro services using the above-mentioned steps 
