@@ -1,1 +1,4 @@
-# Implementation of Service Mesh Technology for Codestorm Microservices
+# Implementation of Service Mesh Technology for Code-storm Micro services
+
+Introduction:
+The Milestone 3 for Code-storm team comprises of the implementation of service mesh technology across all the micro services. This technology manages all the service to service communication and resides at the infrastructure layer of the system.
