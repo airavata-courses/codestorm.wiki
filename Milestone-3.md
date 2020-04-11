@@ -4,10 +4,12 @@
 The Milestone 3 for Code-storm team comprises of the implementation of service mesh technology across all the micro services. This technology manages all the service to service communication and resides at the infrastructure layer of the system. This is typically achieved via usage of web proxy server OR "side-car" proxies that are deployed along with the each micro service via which all the system traffic is routed.
 
 ## Problem Statement:
-* The Code-storm project comprises of 5 micro services namely User Management, Session Management, Data Retrieval, Model Execution & Post Processing along with an API gateway that connects these services to the User Interface
-* Each of the micro services has been containerized using Docker and the communication between the same has been made possible through Apache Kafka.
-* However there exist following vulnerabilities in the system that need to be addressed:
+The Code-storm project comprises of 5 micro services namely User Management, Session Management, Data Retrieval, Model Execution & Post Processing along with an API gateway that connects these services to the User Interface. Each of the micro services has been containerized using Docker and the communication between the same has been made possible through Apache Kafka. However there exist problems related to the following parameters in the system that need to be addressed:
 ### Management of Traffic Flow
 Currently all the micro services "talk" to each other via direct internal communication. This can cause a problem if the system needs to be scaled up
 ### Security Layer
-The system is vulnerable to the security threats and requires an 
+The system is vulnerable to the security threats
+### Load Balancing
+The system is susceptible to a very large number of requests
+### Logging and Monitoring
+The system lacks a detailed logging mechanism that can aid in detecting possible causes of failure
