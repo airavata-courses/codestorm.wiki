@@ -28,3 +28,6 @@ In order to overcome the above-mentioned pitfalls, the team plans to use the ser
 6. Execution of the creation command on the new YAML file results in the start of the Envoy proxy "side-car"
 7. Deploy the minimal Istio resources in order to route traffic to service and pods
 8. Use the Vanilla Kubernetes approach to create a second deployment via a new docker image tagged to the same pod label and eventually deploy all the micro services using the above-mentioned steps 
+
+# Part B : Project Implementation
+
