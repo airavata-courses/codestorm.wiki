@@ -32,3 +32,17 @@ In order to overcome the above-mentioned pitfalls, the team plans to use the ser
 # Part B : Project Implementation
 
 ## Final Problem Statement:
+
+## Differences from Initial Problem Statement:
+
+## Problem Statement Development:
+
+## Methodology:
+
+## Implementation:
+
+## Evaluation:
+
+## Conclusions and Outcomes:
+
+## Team Member Contributions:
