@@ -86,9 +86,12 @@ Overall the team received a steep learning curve about the concepts underlying t
    - Linkerd Download and Installation.
    - Linkerd Controlplane and Dataplane deployment.
 2. Daksha Nagre
+   - Looked up on Istio, Envoy Tutorials and Concepts.
+   - Creation of new VMs, Networks, Security Groups, Routers on Openstack in collaboration with Drishti Dhamejani, Nikhil Mankame. 
+   - Install and Configured Istioctl.
 3. Nikhil B Mankame
    - Looked up Istio Tutorials & Concepts
-   - Creation of new VMs, Networks, Security Groups, Routers on Openstack in collaboration with Drishti Dhamejani
+   - Creation of new VMs, Networks, Security Groups, Routers on Openstack in collaboration with Drishti Dhamejani and Daksha Nagre
    - Deployment of new Kubernetes Cluster via ansible scripts:
      - https://github.com/airavata-courses/codestorm/commit/5786d7f1064d813894c81cea24a76309960eb2e3
    - Istio Download and Installation
