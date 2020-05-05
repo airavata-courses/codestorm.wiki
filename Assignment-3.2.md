@@ -83,3 +83,14 @@ Overall the team received a steep learning curve about the concepts underlying t
 1. Drishti Dhamejani
 2. Daksha Nagre
 3. Nikhil B Mankame
+   - Looked up Istio Tutorials & Concepts
+   - Creation of new VMs, Networks, Security Groups, Routers on Openstack in collaboration with Drishti Dhamejani
+   - Deployment of new Kubernetes Cluster via ansible scripts:
+     - https://github.com/airavata-courses/codestorm/tree/dockerize-flask-node/New_Kubernetes_Cluster
+   - Istio Download and Installation
+   - Namespace Configuration and Sidecar proxies deployment
+   - Deployment of 3 features:
+     - Request Routing
+     - Fault Injection
+     - Traffic Shifting
+     - https://github.com/airavata-courses/codestorm/tree/dockerize-flask-node/Istio_Configurations
