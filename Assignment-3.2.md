@@ -36,7 +36,7 @@ Each of these micro services communicate directly with each other. In addition, 
 The following were the steps taken for the installation process:
 1. Log in to the Master VM.
 2. git clone the repository: 
-   https://github.com/DickChesterwood/istio-fleetman/tree/master/_course_files/warmup-exercise
+   - https://github.com/DickChesterwood/istio-fleetman/tree/master/_course_files/warmup-exercise
 3. Navigate to the path istio-fleetman/tree/master/_course_files/warmup-exercise
 4. Execute the following commands:
    - kubectl apply -f 1-istio-init.yaml
