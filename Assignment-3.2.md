@@ -52,6 +52,14 @@ The following were the steps taken for the installation process:
    - https://github.com/airavata-courses/codestorm.git
 8. Navigate to the path codestorm/Kubernetes/kubectl_secret
    - kubectl apply -f kubernetes_production.yml --validate=false
+9. Execute the following commands:
+   - kubectl get services
+   - kubectl get pods
+   Wait until all the pods are ready and in running state
+10. Access the Kiali Dashboard:
+    http://149.165.171.133:30007
+    ![Kiali](https://user-images.githubusercontent.com/46185856/81035311-6c1ffc80-8e68-11ea-885b-88a2c69d512c.PNG)
+
 
 ## Evaluation:
 
