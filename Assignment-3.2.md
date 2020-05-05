@@ -81,6 +81,10 @@ Overall the team received a steep learning curve about the concepts underlying t
 ## Team Member Contributions:
 
 1. Drishti Dhamejani
+   - Looked up on LinkerD Tutorials and Concepts.
+   - Creation of new VMs, Networks, Security Groups, Routers on Openstack in collaboration with Drishti Dhamejani.
+   - Linkerd Download and Installation.
+   - Linkerd Controlplane and Dataplane deployment.
 2. Daksha Nagre
 3. Nikhil B Mankame
    - Looked up Istio Tutorials & Concepts
