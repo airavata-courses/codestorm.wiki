@@ -42,7 +42,9 @@ The following were the steps taken for the installation process:
    - kubectl apply -f 1-istio-init.yaml
    - kubectl apply -f 2-istio-minikube.yaml
    - kubectl apply -f 3-kiali-secret.yaml
-
+5. Add a namespace label to instruct Istio to automatically inject Envoy sidecar proxies when you deploy your application 
+   later:
+   - kubectl label namespace default istio-injection=enabled
 
 
 ## Evaluation:
