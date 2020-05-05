@@ -15,8 +15,11 @@ The CodeStorm Project comprises of the following micro services:
 * Model Execution
 * Post Processing 
 
-Each of these micro services communicate directly with each other. In addition, it was noticed that a upon performing analysis step before data retrieval step led to an application error. Moreover, the application too failed to handle more than 1000 requests. In order to overcome these issues, the team decided to make a use of service mesh technology and the allied tools that could help tide over the above-mentioned issues. 
+Each of these micro services communicate directly with each other. In addition, it was noticed that a upon performing analysis step before data retrieval step led to an application error. Moreover, the application too failed to handle more than 1000 requests. In order to overcome these issues, the team decided to make a use of service mesh technology and the allied tools that could help tide over the above-mentioned issues. The team decided to break the problem statement into following sub-tasks
 
+* Explore and Implement different service mesh technologies
+* Implement a robust communication method between the microservices
+* Make the system fault tolerant and scalable.
 
 ## Methodology:
 
