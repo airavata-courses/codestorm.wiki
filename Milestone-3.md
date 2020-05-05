@@ -32,12 +32,12 @@ In order to overcome the above-mentioned pitfalls, the team plans to use the ser
 # Part B : Project Implementation
 
 ## Final Problem Statement:
-The CodeStorm Project comprises of the following micro services
-User Management
-Session Management
-Data Analysis
-Model Execution
-Post Processing 
+The CodeStorm Project comprises of the following micro services:
+* User Management
+* Session Management
+* Data Analysis
+* Model Execution
+* Post Processing 
 
 ## Differences from Initial Problem Statement:
 
