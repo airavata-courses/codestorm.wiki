@@ -33,7 +33,7 @@ Each of these micro services communicate directly with each other. In addition, 
 
 ### Istio (1.5.2)
 
-The following were the steps taken for the installation process:
+The following were the steps taken for the installation, configuration & deployment process:
 1. Log in to the Master VM.
 2. git clone the repository: 
    - https://github.com/DickChesterwood/istio-fleetman/tree/master/_course_files/warmup-exercise
@@ -63,8 +63,14 @@ The following were the steps taken for the installation process:
 12. Access the Grafana Dashboard:
     http://149.165.171.133:31002
     ![Grafana](https://user-images.githubusercontent.com/46185856/81035695-16e4ea80-8e6a-11ea-876a-5596fb99a517.PNG)
-
-
+13. Navigate to the path https://github.com/airavata-courses/codestorm/tree/dockerize-flask-node/Istio_Configurations
+14. Execute the following commands:
+    - kubectl apply -f virtual-service-all-v1.yaml
+    - kubectl apply -f destination-rules.yaml
+    - kubectl apply -f fault-injection.yaml
+    - kubectl apply -f traffic-shifting.yaml
+15. The first two commands implement request routing feature, the third command injects the fault tolerance feature 
+    and the last command takes care of routing the incoming traffic to by certain percentage to different system versions 
 
 ## Evaluation:
 
