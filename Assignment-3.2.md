@@ -33,6 +33,9 @@ Each of these micro services communicate directly with each other. In addition, 
 
 ### Istio (1.5.2)
 
+* The following steps were followed for the installation process:
+  https://slack-redir.net/link?url=https%3A%2F%2Fgithub.com%2FDickChesterwood%2Fistio-fleetman%2Ftree%2Fmaster%2F_course_files%2Fwarmup-exercise
+
 ## Evaluation:
 
 ## Conclusions and Outcomes:
