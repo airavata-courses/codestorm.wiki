@@ -31,6 +31,8 @@ Each of these micro services communicate directly with each other. In addition, 
 
 ## Implementation:
 
+### Istio (1.5.2)
+
 ## Evaluation:
 
 ## Conclusions and Outcomes:
