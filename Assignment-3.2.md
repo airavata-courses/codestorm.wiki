@@ -48,6 +48,10 @@ The following were the steps taken for the installation process:
 6. Destroy the application pods using the following command:
    - kubectl delete deployment.apps/weather-app-frontend service/weather-app-frontend
    - kubectl delete deployment.apps/weather-app service/weather-app
+7. git clone the repository:
+   - https://github.com/airavata-courses/codestorm.git
+8. Navigate to the path codestorm/Kubernetes/kubectl_secret
+   - kubectl apply -f kubernetes_production.yml --validate=false
 
 ## Evaluation:
 
