@@ -82,7 +82,7 @@ Overall the team received a steep learning curve about the concepts underlying t
 
 1. Drishti Dhamejani
    - Looked up on LinkerD Tutorials and Concepts.
-   - Creation of new VMs, Networks, Security Groups, Routers on Openstack in collaboration with Drishti Dhamejani.
+   - Creation of new VMs, Networks, Security Groups, Routers on Openstack in collaboration with Nikhil Mankame.
    - Linkerd Download and Installation.
    - Linkerd Controlplane and Dataplane deployment.
 2. Daksha Nagre
