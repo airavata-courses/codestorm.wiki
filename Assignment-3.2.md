@@ -34,7 +34,14 @@ Each of these micro services communicate directly with each other. In addition, 
 ### Istio (1.5.2)
 
 * The following steps were followed for the installation process:
-  https://github.com/DickChesterwood/istio-fleetman/tree/master/_course_files/warmup-exercise
+1. Log in to the Master VM.
+2. git clone the repository https://github.com/DickChesterwood/istio-fleetman/tree/master/_course_files/warmup-exercise
+3. Navigate to the path istio-fleetman/tree/master/_course_files/warmup-exercise
+4. Execute the following commands:
+   - kubectl apply -f 1-istio-init.yaml
+   - kubectl apply -f 2-istio-minikube.yaml
+   - kubectl apply -f 3-kiali-secret.yaml
+
 
 
 ## Evaluation:
