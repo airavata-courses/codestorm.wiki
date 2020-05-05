@@ -1,4 +1,3 @@
-# Part B : Project Implementation
 
 ## Final Problem Statement:
 The CodeStorm Project comprises of the following micro services:
