@@ -38,6 +38,7 @@ The CodeStorm Project comprises of the following micro services:
 * Data Analysis
 * Model Execution
 * Post Processing 
+
 The above-mentioned micro services directly communicate with each other. 
 
 ## Differences from Initial Problem Statement:
