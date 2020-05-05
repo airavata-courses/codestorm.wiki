@@ -73,7 +73,13 @@ The following were the steps taken for the installation, configuration & deploym
     and the last command takes care of routing the incoming traffic to by certain percentage to different system versions 
 
 ## Evaluation:
+Please follow the Steps mentioned in the implementation section in order to evaluate the system.
 
 ## Conclusions and Outcomes:
+Overall the team received a steep learning curve about the concepts underlying the service mesh technologies and their scenario based uses. Moreover, the assignment presented a broad and an open ended problem related to the micro services architecture of the code storm team that can have multiple solutions.
 
 ## Team Member Contributions:
+
+1. Drishti Dhamejani
+2. Daksha Nagre
+3. Nikhil B Mankame
