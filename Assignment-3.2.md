@@ -45,7 +45,9 @@ The following were the steps taken for the installation process:
 5. Add a namespace label to instruct Istio to automatically inject Envoy sidecar proxies when you deploy your application 
    later:
    - kubectl label namespace default istio-injection=enabled
-
+6. Destroy the application pods using the following command:
+   - kubectl delete deployment.apps/weather-app-frontend service/weather-app-frontend
+   - kubectl delete deployment.apps/weather-app service/weather-app
 
 ## Evaluation:
 
