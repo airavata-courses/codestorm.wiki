@@ -3,7 +3,7 @@
 
 Implementation of service mesh technologies for the micro services of the codestorm project.
 
-## Differences from Initial Problem Statement
+## Differences from Initial Problem Statement:
 
 The codestorm team initially faced a lot of issues while configuration of the different service mesh technologies with current Kubernetes version (1.11.1). In order to overcome the issue, the team had to upgrade the Kubernetes version from (1.11) to (1.14) which is compatible with most other service mesh tools. In order to upgrade the Kubernetes version, the team had to create new VM instances, set up Kubernetes Cluster on the newly created VMs via Ansible scripts and finally deploy the application to the newly generated cluster. This unaccounted change led the team to focus on two service mesh technologies i.e. Istio and LinkerD.
 
