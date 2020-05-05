@@ -86,11 +86,11 @@ Overall the team received a steep learning curve about the concepts underlying t
    - Looked up Istio Tutorials & Concepts
    - Creation of new VMs, Networks, Security Groups, Routers on Openstack in collaboration with Drishti Dhamejani
    - Deployment of new Kubernetes Cluster via ansible scripts:
-     - https://github.com/airavata-courses/codestorm/tree/dockerize-flask-node/New_Kubernetes_Cluster
+     - https://github.com/airavata-courses/codestorm/commit/5786d7f1064d813894c81cea24a76309960eb2e3
    - Istio Download and Installation
    - Namespace Configuration and Sidecar proxies deployment
    - Deployment of 3 features:
      - Request Routing
      - Fault Injection
      - Traffic Shifting
-     - https://github.com/airavata-courses/codestorm/tree/dockerize-flask-node/Istio_Configurations
+     - https://github.com/airavata-courses/codestorm/commit/a8ad79fc31e1d29cd87837dabe7c9db97d4ef003
