@@ -119,6 +119,14 @@ Referenced from: https://linkerd.io/2/getting-started/
 
 `linkerd install | kubectl apply -f -`
 
+- Now to install Linkerd control plane
+
+`linkerd check`
+
+- To check the components that have been installed, run:
+
+`kubectl -n linkerd get deploy`
+
 
 ## Team Member Contributions:
 
