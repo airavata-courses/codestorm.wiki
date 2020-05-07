@@ -56,7 +56,7 @@ The following were the steps taken for the installation, configuration & deploym
    - kubectl get services
    - kubectl get pods
    Wait until all the pods are ready and in running state
-10. Access the application: http://149.165.171.133:30007
+10. Access the application: http://149.165.171.133:30001
 11. Access the Kiali Dashboard:
     http://149.165.171.133:31000
     ![Kiali](https://user-images.githubusercontent.com/46185856/81035311-6c1ffc80-8e68-11ea-885b-88a2c69d512c.PNG)
