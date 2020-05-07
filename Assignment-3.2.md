@@ -78,7 +78,50 @@ Please follow the Steps mentioned in the implementation section in order to eval
 ## Conclusions and Outcomes:
 Overall the team received a steep learning curve about the concepts underlying the service mesh technologies and their scenario based uses. Moreover, the assignment presented a broad and an open ended problem related to the micro services architecture of the code storm team that can have multiple solutions.
 
+## Linkerd
+
+### Benefits of Linkerd
+ - Grafana Dashboard.
+ - Enforced security by default mTLS encryption.
+ - Customizable Proxy server to define authorization and security rules.
+ - You can also customize route relay.
+ - Has lesser functionalities than Istio but speeds up communication as compared to Istio.
+
+## Linkerd Installation
+
+Referenced from: https://linkerd.io/2/getting-started/
+
+- Linkerd runs on Kubernetes 1.13 or more. Therefore, check the version of Kubernetes, by running the following command:
+
+`kubectl version --short`
+
+- If first time, download Linkerd CLI using:
+
+`curl -sL https://run.linkerd.io/install | sh`
+
+- Download CLI using 
+
+`export PATH=$PATH:$HOME/.linkerd2/bin`
+
+- Download and install the CLI with:
+
+`brew install linkerd`
+
+- Verify if the CLI is running with:
+
+`linkerd version`
+
+- Validate Kubernetes cluster
+
+`linkerd check --pre`
+
+- Install Linkerd cluster using
+
+`linkerd install | kubectl apply -f -`
+
+
 ## Team Member Contributions:
+
 
 1. Drishti Dhamejani
    - Looked up on LinkerD Tutorials and Concepts.
